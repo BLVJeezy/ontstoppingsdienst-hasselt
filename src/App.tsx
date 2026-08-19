@@ -36,7 +36,8 @@ import fotoRegenput from "@/assets/refs/regenput-1.webp";
 const hasselt = {
   city: "Hasselt",
   postalCode: "3500",
-  h1: "Loodgieter & Ontstoppingsdienst Hasselt ➤ 24/7 Riool Verstopt?",
+  h1: "Ontstoppingsdienst Hasselt ➤ 24/7 Riool Verstopt? Wij Zijn er",
+  introLead: "Riool verstopt in Hasselt? Snel en vakkundig opgelost door Riory.",
   intro:
     "Loodgieter nodig in Hasselt? Of uw riool is verstopt, uw septische put loopt over, of u rioollucht heeft in huis — Riory is uw lokale loodgieter en ontstoppingsdienst in Hasselt, 24/7 bereikbaar, doorgaans binnen 1 à 2 uur ter plaatse. Wij werken dagelijks in heel Hasselt en alle deelgemeenten: Kermt, Kuringen, Stevoort, Wimmertingen en Sint-Lambrechts-Herk.",
   introExtra:
@@ -172,6 +173,9 @@ function App() {
             <div>
               <div className="mb-6 space-y-4">
                 <p className="text-lg md:text-xl font-heading font-bold text-foreground leading-snug">
+                  {hasselt.introLead}
+                </p>
+                <p className="text-base md:text-lg text-muted-foreground font-body leading-relaxed">
                   {hasselt.intro}
                 </p>
                 <p className="text-base md:text-lg text-muted-foreground font-body leading-relaxed">
